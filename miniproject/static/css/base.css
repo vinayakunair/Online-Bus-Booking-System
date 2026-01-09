@@ -1,0 +1,159 @@
+
+
+
+
+.logo {
+
+    height: 10vh;
+    width: 10vw;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background-color: white;
+ 
+  z-index: 9999;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.content{
+    min-height: 700px;
+}
+
+.navbar-left{
+    color: red;
+}
+
+.navbar-left .logo {
+  height: 8vh;
+  width: auto;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px; 
+  font-family: Arial, sans-serif;
+  padding-right: 70px;
+}
+
+.right-item {
+  display: flex;
+  align-items: center;
+  color: #000;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+.navbar-center {
+  
+  font-family: Arial, sans-serif;
+}
+
+.bustickets {
+  color: red; 
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+
+.bustickets:hover {
+  color: blue; 
+  text-decoration: none; 
+
+}
+
+
+
+.nav-link{
+color: red;
+}
+
+.nav-link:hover{
+  color: blue;
+}
+
+.nav-linkk{
+  text-decoration: none;
+  color: blue;
+}
+
+.spn{
+  color: blueviolet;
+}
+
+.fyb{
+  text-decoration: none;
+  color: red;
+}
+
+.dropdown-menu{
+  z-index: 9999;
+}
+
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .navbar-left {
+    flex-direction: column;
+  }
+
+  .navbar-center {
+    margin: 10px 0;
+  }
+
+  .navbar-right {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .logo img, .navbar-left .logo {
+    height: 8vh;
+    width: auto;
+  }
+
+  .content {
+    padding: 10px;
+  }
+
+ 
+}
+
+
+@media (min-width: 769px) {
+  .navbar {
+    flex-direction: row;
+  }
+
+  .navbar-right {
+    gap: 50px;
+  }
+
+ 
+}
+
+.right-item:hover{
+  height: 50px;
+  background-color: rgba(128, 128, 128, 0.099);
+  border-radius: 24px;
+  
+}

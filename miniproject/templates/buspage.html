@@ -1,0 +1,125 @@
+{% if buses %}
+    <h2 class="section-title">Available Buses</h2>
+
+    <div class="bus-list">
+        {% for bus in buses %}
+            <div class="bus-card">
+                
+                <div class="bus-info">
+                    <h3 class="bus-name">{{ bus.name }}</h3>
+                    <p class="route">{{ bus.from_place }} → {{ bus.to_place }}</p>
+
+                    <div class="timings">
+                        <div>
+                            <span class="label">Departure</span>
+                            <span class="value">{{ bus.departure_time }}</span>
+                        </div>
+                        <div>
+                            <span class="label">Arrival</span>
+                            <span class="value">{{ bus.arrival_time }}</span>
+                        </div>
+                    </div>
+
+                    <p class="price">₹{{ bus.price }}</p>
+                </div>
+
+                <div class="action">
+                    <a href="{% url 'paymentpage' bus.id %}" class="book-btn">
+                        Book Bus
+                    </a>
+                </div>
+
+               
+
+            </div>
+        {% endfor %}
+    </div>
+
+{% else %}
+    <p>No buses found for your selected route and date.</p>
+{% endif %}
+
+
+<style>
+    .section-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+  
+}
+
+.bus-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.bus-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #eee;
+}
+
+.bus-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.bus-name {
+    font-size: 20px;
+    margin: 0;
+}
+
+.route {
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+.timings {
+    display: flex;
+    gap: 40px;
+    margin-top: 8px;
+}
+
+.label {
+    font-size: 13px;
+    opacity: 0.6;
+}
+
+.value {
+    font-weight: bold;
+    font-size: 15px;
+    display: block;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.action {
+    display: flex;
+    align-items: center;
+}
+
+.book-btn {
+    background: #d32f2f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+
+ 
+}
+
+.book-btn:hover {
+    background: #b71c1c;
+}
+
+</style>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking Confirmed</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #e8f5e9; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 40px 50px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-top: 6px solid #2e7d32; 
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #4caf50;
+            margin-bottom: 20px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: #2e7d32;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+       
+        }
+
+        .back-btn:hover {
+            background: #1b5e20;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Booking Confirmed!</h1>
+        <p>Your booking for {{Bus.name}} is successful.</p>
+
+        <a href="/findyourbus/mainpage" class="back-btn">Go Back</a>
+    </div>
+
+</body>
+</html>
+

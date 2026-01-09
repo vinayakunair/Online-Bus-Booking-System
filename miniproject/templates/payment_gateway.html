@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 350px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .option {
+            border: 1px solid #ddd;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+
+        .option:hover {
+            border-color: #007bff;
+        }
+
+        .option input {
+            margin-right: 10px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #007bff;
+            padding: 12px;
+            border: none;
+            margin-top: 15px;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background: #0056d6;
+        }
+
+        label {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Payment Method</h2>
+
+        <label class="option">
+            <span>Credit Card</span>
+            <input type="radio" name="payment" value="credit">
+        </label>
+
+        <label class="option">
+            <span>Debit Card</span>
+            <input type="radio" name="payment" value="debit">
+        </label>
+
+        <label class="option">
+            <span>UPI</span>
+            <input type="radio" name="payment" value="upi">
+        </label>
+        <a href="{%url 'booking_confirmed' %}">
+        <button class="submit-btn">Proceed to Pay</button>
+        </a>
+    </div>
+
+</body>
+</html>

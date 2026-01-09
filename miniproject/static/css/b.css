@@ -1,0 +1,33 @@
+/* Remove default margins */
+body {
+    margin: 0;
+}
+
+/* Container should not break sticky */
+.main {
+    width: 100%;
+    /* DO NOT SET height: 100vh; */
+}
+
+/* Sticky Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: white;
+    padding: 15px 20px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #ddd;
+}
+
+/* Optional: long content so scrolling works */
+.content .box {
+    height: 300px;
+    margin: 20px;
+    background: #e2e2e2;
+}

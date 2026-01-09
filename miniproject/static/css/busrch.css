@@ -1,0 +1,24 @@
+ .header{
+        
+
+    }
+   .header  h3{
+        font-family: sans-serif;
+          color: blue !important;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .content{
+
+    }
+    .content h3{
+          color: red;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }

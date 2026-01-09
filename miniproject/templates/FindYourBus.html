@@ -1,0 +1,118 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+{{ block.super }}
+<link rel="stylesheet" href="{% static 'css/FindYourBus.css' %}">
+{% endblock %}
+
+
+
+{% block content %}
+{% if messages %}
+<ul class="messages">
+    {% for message in messages %}
+        <li class="{{ message.tags }}">{{ message }}</li>
+    {% endfor %}
+</ul>
+{% endif %}
+
+<div class="maina">
+    <div class="buspic">
+    <img src="{% static 'images/HomeBanner.webp' %}" alt="" class="banner">
+    </div>
+    <div class="mainc">
+        <div class="search-box">
+            <form action="{% url 'buspage' %} " method="get">
+              <input list="from_places" placeholder="From" class="from" name="from_place">
+              <datalist id="from_places">
+                <option value="Kochi">
+                <option value="Trivandrum">
+                <option value="Calicut">
+                <option value="Bangalore">
+                <option value="Chennai">
+              </datalist>
+
+              <input list="to_places" placeholder="To" class="to" name="to_place">
+              <datalist id="to_places">
+                <option value="Kochi">
+                <option value="Trivandrum">
+                <option value="Calicut">
+                <option value="Bangalore">
+                <option value="Chennai">
+              </datalist>
+              <input class="datebut" type="date" name="journey_date" min="{{ today|date:'Y-m-d' }}" required>
+              <button class="search-btn">Search Buses</button>
+            </form>
+        </div>
+
+
+            <section class="whats-new-section">
+                <h2>What's new</h2>
+
+                <div class="whats-new-cards">
+
+                    
+                    <div class="wn-card wn-bg">
+                        <h3>Introducing Bus Pass</h3>
+                        <p>Travel unlimited<br>with Bus Pass</p>
+                        
+                    </div>
+
+                    
+                    <div class="wn-card wn-red">
+                        <h3>Free Cancellation</h3>
+                        <p>Get 100% refund on cancellation</p>
+                        
+                    </div>
+
+                    
+                    <div class="wn-card wn-green">
+                        <h3>Introducing Bus timetable</h3>
+                        <p>Get local bus timings<br>between cities in your state</p>
+                        
+                    </div>
+
+                    
+                    <div class="wn-card wn-blue">
+                        <h3>FlexiTicket</h3>
+                        <p>Get amazing benefits<br>on Date Change & Cancellation</p>
+                    
+                    </div>
+
+                </div>
+            </section>
+
+
+            <section class="booking-guide">
+                <h2>How to Book Bus Tickets Online on FindYourBus?</h2>
+
+                <p>Below are some simple steps that you can follow when booking bus tickets online on FindYourBus.</p>
+
+                <ul>
+                    <li><strong>Step 1:</strong> Visit the FindYourBus website or app.</li>
+                    <li><strong>Step 2:</strong> Select your preferred mode of transport, either bus or train.</li>
+                    <li><strong>Step 3:</strong> Select your travel date and journey details.</li>
+                    <li><strong>Step 4:</strong> Search for your preferred bus available on your chosen travel date and route.</li>
+                    <li><strong>Step 5:</strong> Select your preferred boarding or dropping points and enter your contact details.</li>
+                    <li><strong>Step 7:</strong> Choose from multiple payment options to proceed with the payment process.</li>
+                    <li><strong>Step 8:</strong> After the successful payment, you will receive a confirmation of your bus bookings on your registered email ID or mobile number.</li>
+                </ul>
+
+                <h2>Exclusive Offers on FindYourBus</h2>
+
+                <p>
+                    FindYourBus provides exclusive offers and deals on bus ticket booking for travellers. 
+                    Additionally, you can also get festive offers on apps or specific to bus operators. 
+                    All you need to do is check bus booking offers on FindYourBus and apply the coupon code mentioned 
+                    on the website or app to avail the discount. 
+                    FindYourBus keeps adding new discounts and offers depending on the seasonality, festivals, and other events.
+                </p>
+            </section>
+
+    </div>
+</div>
+
+
+{% endblock %}
